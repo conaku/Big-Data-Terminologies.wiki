@@ -1,1 +1,15 @@
 # Big Data Terminologies
+
+## SQOOP    
+        -> Efficiently bulk transfer data between hadoop and structured data stores like Teradata, Netezza, Oracle, SQLServer, MySQL, Postgress
+        -> It helps offload certain tasks like certain tasks like ETL Offload from EDW to Hadoop 
+
+## FLUME
+         -> Distributed, reliable and highly available service for collecting, aggregating and moving large amount of log data to hadoop
+         -> Currently it is being superceded by Apache Nifi and this can go off eventually
+
+## KAFKA
+         -> fast , scalable , fault tolerant publish-subscribe messaging system      
+         -> Used in place of JMS ( Java Messaging System ) and AMQP ( Advanced Message Queuing Protocol )
+         -> Popular for higher throughput , reliability and replicability
+         -> Used in conjunction with Storm , HBase and Spark
