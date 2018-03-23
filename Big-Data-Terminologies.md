@@ -24,3 +24,10 @@
           -> Provides capability for both SQL on Hadoop and JDBC
           -> Full ACID compliance
           -> Provides NoSQL capabilities with HBase in backend
+          -> Supports Spark , Hive , Pig , Flume , MapReduce
+          -> Developed as part of Salesforce.com
+
+## Storm
+          -> Distributed real-time Computation Framework for processing large volumes of data
+          -> Preferred when sub-millisecond latency becomes critical
+          -> Storm is also used by lot of IoT scenarios like telecos of the world 
