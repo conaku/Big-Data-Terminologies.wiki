@@ -68,6 +68,11 @@
 
 ## **Data Lifecycle and Governance : Governing the data on hadoop**
 
+## Falcon
+           -> Users can define , schedule and monitor data management policies 
+           -> Leverage Apache Oozie to manage the application workflow
+           -> It address enterprise challenges like : Data Replication , business continuity , data lineage tracing
+
 ## **Data Security : Securing the data on hadoop**
 
 ## **Data Operations : Managing operations of Hadoop Cluster**
