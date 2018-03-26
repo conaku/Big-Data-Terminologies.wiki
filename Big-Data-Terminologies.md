@@ -1,4 +1,4 @@
-# Data Workflow Engines : Moving the data around
+## **Data Workflow Engines : Moving the data around**
 
 ## SQOOP    
         -> Efficiently bulk transfer data between hadoop and structured data stores like Teradata, Netezza, Oracle, SQLServer, MySQL, Postgress
@@ -14,11 +14,22 @@
          -> Popular for higher throughput , reliability and replicability
          -> Used in conjunction with Storm , HBase and Spark
 
-# Data Access Engines : Processing the data on hadoop
+## **Data Access Engines : Processing the data on hadoop**
 
 ## Hive
-          -> Provides SQL on Hadoop
-          -> 
+          -> Provides SQL on Hadoop : Querying and managing large datasets
+          -> explore , structure and analyze the data using SQL syntax
+          -> HCatalog provides global metadata management which can be used to expose hive tables to other applications
+
+## Pig
+           -> Scripting technologies for data operations
+           -> Easy to build ETL (Extract , Transform , Load)
+           -> Developed as part of Yahoo Research Project
+
+## HBase
+            -> NoSQL Columnar Database
+            -> Random read/write access to data
+            -> Designed on the concepts of Google's Bigtable
 
 ## Phoenix
           -> Provides capability for both SQL on Hadoop and JDBC
