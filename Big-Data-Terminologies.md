@@ -31,6 +31,11 @@
             -> Random read/write access to data
             -> Designed on the concepts of Google's Bigtable
 
+## Accumulo
+            -> Low latency and large tables data store/retrieval system
+            -> Provides cell level security
+            -> Specialized for data access security policy implementation that are too complex to implement in HBase
+
 ## Phoenix
           -> Provides capability for both SQL on Hadoop and JDBC
           -> Full ACID compliance
@@ -42,3 +47,9 @@
           -> Distributed real-time Computation Framework for processing large volumes of data
           -> Preferred when sub-millisecond latency becomes critical
           -> Storm is also used by lot of IoT scenarios like telecos of the world 
+
+## Solr
+          -> Search engine that runs as a standalone service using Apache Lucene
+          -> Apache Lucene is a java text library for full text indexing and search
+          -> Has support for REST like HTTP/XML and JSON APIs
+          -> Can be used in a multi-instance cloud mode (SolrCloud) and co-ordination between various instances is taken care by Zookeeper
