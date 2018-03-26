@@ -1,3 +1,15 @@
+## **Common Cross-Industry Use-Cases of Hadoop**
+         -> Active Archive
+         -> Ad Placements and Offers
+         -> ETL EDW Offload
+         -> Single View of Customer
+         -> Recommendation Engine
+         -> Customer Targeting and Acquisition
+         -> Supply Chain Optimization
+         -> New data for Product Management
+         -> Vehicle Data
+         -> Web Personalization and Experience
+
 ## **Data Workflow Engines : Moving the data around**
 
 ## SQOOP    
@@ -57,5 +69,7 @@
 ## **Data Lifecycle and Governance : Governing the data on hadoop**
 
 ## **Data Security : Securing the data on hadoop**
+
+## **Data Operations : Managing operations of Hadoop Cluster**
 
 
