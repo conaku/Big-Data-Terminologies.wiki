@@ -53,3 +53,9 @@
           -> Apache Lucene is a java text library for full text indexing and search
           -> Has support for REST like HTTP/XML and JSON APIs
           -> Can be used in a multi-instance cloud mode (SolrCloud) and co-ordination between various instances is taken care by Zookeeper
+
+## **Data Lifecycle and Governance : Governing the data on hadoop**
+
+## **Data Security : Securing the data on hadoop**
+
+
