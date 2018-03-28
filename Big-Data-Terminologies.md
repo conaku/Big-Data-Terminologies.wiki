@@ -118,4 +118,7 @@
            -> Provides naming registry for distributed systems
            -> distributed applications use Zookeeper to store and mediate updates to important configurations
 
+## Zeppeline
+           -> Web notebooks for interactive data analytics
+
 
