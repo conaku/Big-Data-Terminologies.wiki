@@ -90,6 +90,26 @@
 
 ## **Data Security : Securing the data on hadoop**
 
+## Key Security Features in Hadoop Ecosystem are 
+           -> Apache Knox provided Gateway to guard/check identity
+           -> Identity of users ( Guards ) can be integrated with LDAP Authentication and Active Directory
+           -> Apache Ranger can provide mechanism to create Security Policies 
+           -> Network Segmentation and Firewall can be implemented 
+           -> Data stored on HDFS can be encrypted
+
+## RANGER
+           -> Centralized Security Framework to manage fine grained access control over hadoop data access components like Hive , HBase
+           -> Provides means to manage policies to access files , folders , databases , tables , columns etc
+           -> Policies can be setup for individual users/groups and enforced within hadoop
+
+## KNOX
+           -> Provides perimeter security for Hadoop Cluster 
+           -> Single Point of Entry for all REST interactions
+           -> Hadoop security is simplified for users who access hadoop cluster for accessing data and executing jobs
+           -> Integrates with existing enterprise SSO like LDAP or Active Directory
+
 ## **Data Operations : Managing operations of Hadoop Cluster**
+
+## Ambari
 
 
