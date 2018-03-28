@@ -111,5 +111,11 @@
 ## **Data Operations : Managing operations of Hadoop Cluster**
 
 ## Ambari
+           -> Open Source centralized management - provisioning , managing , monitoring , securing hadoop clusters
+
+## Zookeeper
+           -> Provides distributed configuration service , config synchronization service
+           -> Provides naming registry for distributed systems
+           -> distributed applications use Zookeeper to store and mediate updates to important configurations
 
 
