@@ -54,6 +54,11 @@
           -> Provides NoSQL capabilities with HBase in backend
           -> Supports Spark , Hive , Pig , Flume , MapReduce
           -> Developed as part of Salesforce.com
+## Druid
+          -> Distributed real-time column oriented datastore
+          -> Designed for real-time query
+          -> Key Feature : Sub-millisecond OLAP Query Support , Multi-Dimension filtering , adhoc attribute grouping , extremely fast aggregation
+          -> Key Feature : Real-time streaming data ingest
 
 ## Storm
           -> Distributed real-time Computation Framework for processing large volumes of data
@@ -72,6 +77,16 @@
            -> Users can define , schedule and monitor data management policies 
            -> Leverage Apache Oozie to manage the application workflow
            -> It address enterprise challenges like : Data Replication , business continuity , data lineage tracing
+           -> Capabilities have now been replaced by Data Life-Cycle Manager
+
+## Atlas
+           -> Provides centralized meta-data repository that enable access to meta data from other tools in or outside of hadoop ecosystem
+           -> Provides capabilities like : 
+                   ** Data Classification
+                   ** Centralized Auditing
+                   ** Centralized Lineage
+                   ** Security and Policy Engine
+           -> Atlas has integration with Ranger so that Atlas can provide features like data classification and Ranger can provide capabilities to create security policies ( like specified set of users can have access to specific classified data ) 
 
 ## **Data Security : Securing the data on hadoop**
 
