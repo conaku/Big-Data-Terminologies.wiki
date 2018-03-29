@@ -147,4 +147,5 @@
                 - Ranger based Cluster security
            Centralized Schema Registry
 
+http://partner.hortonworks.com/partnerworks-technical-level-1-track/110927
 
