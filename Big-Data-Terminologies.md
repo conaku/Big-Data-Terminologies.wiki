@@ -10,6 +10,14 @@
          -> Vehicle Data
          -> Web Personalization and Experience
 
+## **Use-Cases for Data-in-Motion**
+          -> Physical Data Movement   
+          -> Continuous Data Ingest
+          -> Streaming ETL
+          -> Streaming Analytics
+
+
+
 ## **Data Workflow Engines : Moving the data around**
 
 ## SQOOP    
@@ -120,5 +128,18 @@
 
 ## Zeppeline
            -> Web notebooks for interactive data analytics
+
+## **Data In Motion**
+           Data Flow Management 
+             - Nifi 
+                - Get data from the Edge
+           Streaming Analytics Manager
+                - Build streaming analytics without coding
+                - Storm 
+                - Kafka
+           Enterprise Services
+                - Ambari based Cluster Management
+                - Ranger based Cluster security
+           Centralized Schema Registry
 
 
