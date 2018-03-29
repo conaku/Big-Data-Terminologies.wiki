@@ -11,12 +11,17 @@
          -> Web Personalization and Experience
 
 ## **Use-Cases for Data-in-Motion**
-          -> Physical Data Movement   
+          -> Physical Data Movement  
+                 - Data movement within/between data centers , cloud , on-premise
           -> Continuous Data Ingest
+                 - Ingest data from any data source 
           -> Streaming ETL
+                 - Full data lineage across extract , transform and load
           -> Streaming Analytics
-
-
+                 - Build Descriptive, prescriptive and predictive analytics
+                 - Model scoring for streaming events
+                 - Real time alerting
+                 - Correlation, aggregation , application of rules in real-time
 
 ## **Data Workflow Engines : Moving the data around**
 
