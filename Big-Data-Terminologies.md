@@ -72,6 +72,7 @@
           -> Designed for real-time query
           -> Key Feature : Sub-millisecond OLAP Query Support , Multi-Dimension filtering , adhoc attribute grouping , extremely fast aggregation
           -> Key Feature : Real-time streaming data ingest
+          -> Druid has UI called Superset that enables working with the database . This UI also provides dash boarding technology for data visualization
 
 ## Storm
           -> Distributed real-time Computation Framework for processing large volumes of data
@@ -138,14 +139,16 @@
            Data Flow Management 
              - Nifi 
                 - Get data from the Edge
-           Streaming Analytics Manager
+             - Minify
+                - Minify provides agents that are deployed on edge devices . Agents are available in C++ , Java 
+           Stream Processing 
+             - Streaming Analytics Manager
                 - Build streaming analytics without coding
-                - Storm 
-                - Kafka
+                - Perform pattern matching
+                - Build Prescriptive and Predictive Analytics
+             - Storm 
+             - Kafka
            Enterprise Services
                 - Ambari based Cluster Management
                 - Ranger based Cluster security
            Centralized Schema Registry
-
-http://partner.hortonworks.com/partnerworks-technical-level-1-track/110927
-
