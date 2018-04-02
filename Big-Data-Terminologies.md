@@ -154,3 +154,30 @@
                 - Ambari based Cluster Management
                 - Ranger based Cluster security
            Centralized Schema Registry
+
+## **Big Data in Cloud**
+           Key Drivers : 
+              - Operator -> A platform that is easy to run and operate
+                     -> Increased business agility -> Ease of use and prescription
+                     -> Reduced Operational Efficiency -> Automated Ops , Scaling and Tuning
+              - Data Analysts -> Fast accurate and reliable access of data
+                     -> Ephemeral Workload with Cloud Storage
+                     -> Consistent Security of systems and data
+     
+              - AWS Offering : Marketplace Offering     
+                     -> Step #1 : HDP Cloud Controller
+                     -> Step #2 : HDP Cluster Create
+                     -> Step #3 : HDP Cluster Resize : Resize/Clone/Terminate
+
+                     Cluster Types : Ephemeral Cluster
+                       -> EDW-ETL : Hive Spark
+                       -> BI : Druid
+                       -> Data Science : Spark + Zepelline
+                       -> EDW-Analytics : Hive + Zepelline
+              - Microsoft Azure Offering :  HDInsights -> Hortonworks cluster on Microsoft Azure
+                       -> Multi-User support through Azure Active Directory
+                       -> Role based access control and auditing => through Apache Ranger Integration
+                       -> Apache Kafka specially designed for IoT Streaming use-cases
+                       -> Enterprise monitoring through OMS (Operations Management Suite) for monitoring the HDInsights cluster 
+                       -> Spark 2.0 , Hive based Datawarehousing , Zepelline Notebook
+                       -> Integration with leading Productivity Applications ( primarily ISV Applications ) 
