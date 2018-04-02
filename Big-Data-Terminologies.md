@@ -137,12 +137,14 @@
 
 ## **Data In Motion**
            Data Flow Management 
-             - Nifi 
+             - Nifi : Ingest , Routing , Management , Delivery
                 - Get data from the Edge
+                - Simple transformation and data routing
+                - Simple Event processing
              - Minify
                 - Minify provides agents that are deployed on edge devices . Agents are available in C++ , Java 
            Stream Processing 
-             - Streaming Analytics Manager
+             - Streaming Analytics Manager : Design , Develop , Deploy and Manage Streaming Analytics App
                 - Build streaming analytics without coding
                 - Perform pattern matching
                 - Build Prescriptive and Predictive Analytics
