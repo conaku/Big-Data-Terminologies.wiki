@@ -115,6 +115,7 @@
            -> Centralized Security Framework to manage fine grained access control over hadoop data access components like Hive , HBase
            -> Provides means to manage policies to access files , folders , databases , tables , columns etc
            -> Policies can be setup for individual users/groups and enforced within hadoop
+           -> Provides centralized dashboard for monitoring various logs of hadoop ecosystem . It uses Banana dashboard
 
 ## KNOX
            -> Provides perimeter security for Hadoop Cluster 
