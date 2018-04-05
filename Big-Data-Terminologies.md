@@ -45,6 +45,13 @@
           -> Provides SQL on Hadoop : Querying and managing large datasets
           -> explore , structure and analyze the data using SQL syntax
           -> HCatalog provides global metadata management which can be used to expose hive tables to other applications
+          -> ACID Merge : It allows to intermingle Inserts , Updates and Deletes
+          -> Hive LLAP is MPP speed at Hadoop Scale
+          -> Hive LLAP introduced the concept of "Hive LLAP SSD Cache" where-by if the worker nodes have SSDs that it can be used to extend DRAM Cache
+          -> In order to use Hive LLAP , Go to Hive View in Ambari and setup the property "Interactive View = true"
+          -> We can create a Materialized Views with Hive OLAP Queries and push it to Druid
+          -> Hive and Druid integration gives us sub-second queries , merge real-time data and historical data
+          -> Star Schema Benchmark
 
 ## Pig
            -> Scripting technologies for data operations
