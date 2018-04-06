@@ -117,6 +117,17 @@
            -> Apache Ranger can provide mechanism to create Security Policies 
            -> Network Segmentation and Firewall can be implemented 
            -> Data stored on HDFS can be encrypted
+           -> 5 Pillars of Hadoop Security are 
+                 1. **Administration **: Centralized management and consistent security
+                    Single administrative consoles to set policies across cluster with Apache Ranger
+                 2. **Authentication **: Authenticate users and systems
+                    Authentication for perimeter and cluster. Integrates with existing Active Directory and LDAP solutions with Kerberos and Knox
+                 3. **Authorization **: Provision access to data
+                    Consistent authorization controls across all hadoop ecosystem with Apache Ranger
+                 4. **Audit **: Maintaining a record of data access
+                    Record of data access events across all components that are consistent and accessible with Apache Ranger
+                 5. **Data Protection **: Protect data at rest and in motion
+                    Secure data at rest and data in motion with Ranger and KMS . PCI compliance requires that keys are stored in Hardware Security Modules (HSMs) rather than a software KMS .
 
 ## RANGER
            -> Centralized Security Framework to manage fine grained access control over hadoop data access components like Hive , HBase
