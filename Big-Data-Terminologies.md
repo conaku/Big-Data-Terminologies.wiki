@@ -200,3 +200,13 @@
                        -> Enterprise monitoring through OMS (Operations Management Suite) for monitoring the HDInsights cluster 
                        -> Spark 2.0 , Hive based Datawarehousing , Zepelline Notebook
                        -> Integration with leading Productivity Applications ( primarily ISV Applications ) 
+
+**Realtime Analytics vs Batch Analytics**
+
+| Factors | Real-time | Batch |
+|---------|-----------|-------|
+| Data    | Age of data is usually less than 15 minutes  | Age of data is usually more than 15 minutes |
+| Data    | Data is in-memory and pushed to disk after processing | Data is usually on disk and brought in-memory for processing |
+| Processing | Data is processed in sub-second to few seconds | Data is processed in seconds to hours |
+| Processing | Processing is continuously running | Processing is sporadic to periodic |
+| Clients    | Execution is only done by automated systems | Execution is done by Human/automated system |
