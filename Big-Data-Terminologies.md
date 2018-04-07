@@ -85,6 +85,15 @@
           -> Distributed real-time Computation Framework for processing large volumes of data
           -> Preferred when sub-millisecond latency becomes critical
           -> Storm is also used by lot of IoT scenarios like telecos of the world 
+          -> Apache Storm is a distributed computation system for processing continuous streams of real-time data
+          -> Enterprises choose Storm for the following reasons :
+                  -> It is Highly Scalable and Fast
+                  -> It provides Fault Tolerance
+                  -> It is Language Agnostic
+          -> A Storm Topology consists of Spouts and Bolts
+          -> A TUPLE is the fundamental data unit in Storm, consisting of an ordered list of values
+          -> The Storm architecture consists of a Nimbus (master node daemon), Supervisors (slave node daemons) and Zookeeper for cluster coordination
+ 
 
 ## Solr
           -> Search engine that runs as a standalone service using Apache Lucene
