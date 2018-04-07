@@ -38,6 +38,9 @@
          -> Used in place of JMS ( Java Messaging System ) and AMQP ( Advanced Message Queuing Protocol )
          -> Popular for higher throughput , reliability and replicability
          -> Used in conjunction with Storm , HBase and Spark
+         -> Key features of Kafka are : Distributed , Partitioned , Replicated
+         -> Key components of Kafka are :  Producer , Consumer , Broker
+         -> Kafka uses Zookeeper to coordinate brokers with producers
 
 ## **Data Access Engines : Processing the data on hadoop**
 
