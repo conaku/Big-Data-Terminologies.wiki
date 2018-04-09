@@ -222,3 +222,7 @@
 | Processing | Data is processed in sub-second to few seconds | Data is processed in seconds to hours |
 | Processing | Processing is continuously running | Processing is sporadic to periodic |
 | Clients    | Execution is only done by automated systems | Execution is done by Human/automated system |
+
+
+**Realtime Analytics Reference Architecture**
+![](https://app.box.com/s/neo8h4j8uoft47nx16maeaoh7qqbryqn)
