@@ -224,5 +224,5 @@
 | Clients    | Execution is only done by automated systems | Execution is done by Human/automated system |
 
 
-**Realtime Analytics Reference Architecture**
-![](https://app.box.com/s/neo8h4j8uoft47nx16maeaoh7qqbryqn)
+**Realtime Analytics Reference Architecture**    
+
